@@ -1,7 +1,19 @@
 {
-  "generated": "2026-11-27T20:18:03Z",
-  "count": 135,
+  "generated": "2026-11-28T20:16:02Z",
+  "count": 136,
   "entries": [
+    {
+      "slug": "2026-11-29",
+      "file": "2026-11-29.md",
+      "date": "2026-11-29",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-11-29",
+      "videoTitle": "Valley101: The Future of AI Agents（硅谷101新英文频道首播级内容）",
+      "show": "硅谷101 Alignment 2026 年度大会现场圆桌",
+      "summary": "硅谷101 刚上线新英文频道 4 小时的首发圆桌——四位正在建造 Grokbot、Harvey、Agent 云基础设施和端侧模型的人，同台拆解「个人 Agent 是不是一门好生意」：从 Grokbot 四周上线内幕、Agent 的信任经济学，到「前沿模型改进已现边际递减、95% Agent 流量已跑在开源小模型上」的硬数据，是近期最密集的一手 Agent 商业分析。",
+      "chars": 9287,
+      "readMinutes": 21
+    },
     {
       "slug": "2026-11-28",
       "file": "2026-11-28.md",
