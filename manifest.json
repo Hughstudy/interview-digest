@@ -1,30 +1,18 @@
 {
-  "generated": "2026-11-30T07:14:11Z",
-  "count": 139,
+  "generated": "2026-11-30T08:04:51Z",
+  "count": 138,
   "entries": [
     {
       "slug": "2026-11-30",
       "file": "2026-11-30.md",
       "date": "2026-11-30",
       "kind": "daily",
-      "title": "📹 每日长访谈深度总结 | 2026-11-30",
+      "title": "📹 每日长访谈深度总结 | 2026-11-30（深读版）",
       "videoTitle": "The strongest objections to RSI（列表页显示名：What the skeptics get right about superintelligence）",
       "show": "Dwarkesh Patel Podcast",
-      "summary": "RSI（递归自我改进）系列续集——Dwarkesh 把文章发布后收到的最强反对意见逐条摆上桌，和共同执笔人现场拆解。这不是预测宣讲，而是一场\"我的论点哪里最脆弱\"的攻防复盘，反 AI 加速叙事者与加速叙事者都能各取所需。",
-      "chars": 14753,
-      "readMinutes": 33
-    },
-    {
-      "slug": "2026-11-30-rsi-deep-dive",
-      "file": "2026-11-30-rsi-deep-dive.md",
-      "date": "2026-11-30",
-      "kind": "extra",
-      "title": "📹 深读版 | The strongest objections to RSI——Dwarkesh 逐条答辩全解",
-      "videoTitle": "The strongest objections to RSI（列表页显示名：What the skeptics get right about superintelligence）",
-      "show": "Dwarkesh Patel Podcast",
-      "summary": "这场访谈是一场答辩：Dwarkesh 的 RSI 文章发出后收到大量高质量反对意见，他和共同执笔人 Max 逐条摆上桌。整场结构可以压成一张地图——RSI 论证的承重链有四环，反对者分别攻击不同环节，Dwarkesh 的全部回应都是在加固或诚实标注最脆弱处：",
-      "chars": 92496,
-      "readMinutes": 206
+      "summary": "RSI 系列续集——Dwarkesh 把文章发布后收到的最强反对意见逐条摆上桌，和共同执笔人现场拆解。这不是预测宣讲，而是一场「我的论点哪里最脆弱」的攻防复盘，反 AI 加速叙事者与加速叙事者都能各取所需。",
+      "chars": 100794,
+      "readMinutes": 224
     },
     {
       "slug": "2026-11-30-ted-hinton-risks",
