@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T20:23:01Z",
-  "count": 137,
+  "generated": "2026-11-30T05:06:08Z",
+  "count": 138,
   "entries": [
     {
       "slug": "2026-11-30",
@@ -13,6 +13,18 @@
       "summary": "RSI（递归自我改进）系列续集——Dwarkesh 把文章发布后收到的最强反对意见逐条摆上桌，和共同执笔人现场拆解。这不是预测宣讲，而是一场\"我的论点哪里最脆弱\"的攻防复盘，反 AI 加速叙事者与加速叙事者都能各取所需。",
       "chars": 14753,
       "readMinutes": 33
+    },
+    {
+      "slug": "2026-11-30-ted-hinton-risks",
+      "file": "2026-11-30-ted-hinton-risks.md",
+      "date": "2026-11-30",
+      "kind": "extra",
+      "title": "TED 对谈 Geoffrey Hinton：AI 教父最担忧的风险（2026-11-24）",
+      "videoTitle": "",
+      "show": "",
+      "summary": "开场 Chris Anderson 直接问\"风险的层级\"。Hinton 的排序值得注意：他谈得最多的确实是存在性威胁（AI 接管人类），但他明确纠正外界印象——那不是他唯一关注点。他列出两类：",
+      "chars": 9070,
+      "readMinutes": 20
     },
     {
       "slug": "2026-11-29",
