@@ -1,7 +1,19 @@
 {
-  "generated": "2026-11-30T20:12:58Z",
-  "count": 139,
+  "generated": "2026-12-01T20:18:56Z",
+  "count": 140,
   "entries": [
+    {
+      "slug": "2026-12-02",
+      "file": "2026-12-02.md",
+      "date": "2026-12-02",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-02",
+      "videoTitle": "独家专访 Amazon CTO Werner Vogels：全球云计算巨头的 AI 未来如何构建（Exclusive Interview with Amazon CTO Werner Vogels: How Is the World's Largest Cloud Giant Building Its AI Future）",
+      "show": "硅谷101",
+      "summary": "AWS 从 2004 年一次 12 小时宕机中被\"逼出来\"的完整复盘——从 Oracle 数据库故障、Dynamo 论文、EC2 上市，到 AI 时代 2200 亿美元 capex 和 Trainium 自研芯片的战略逻辑，全程由 20 年 CTO 讲透\"为什么\"，信息密度极高，且是独立媒体专访（非 PR 物）。",
+      "chars": 11788,
+      "readMinutes": 26
+    },
     {
       "slug": "2026-12-01",
       "file": "2026-12-01.md",
