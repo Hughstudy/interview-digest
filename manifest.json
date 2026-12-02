@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-01T20:18:56Z",
-  "count": 140,
+  "generated": "2026-12-02T20:17:34Z",
+  "count": 141,
   "entries": [
+    {
+      "slug": "2026-12-03",
+      "file": "2026-12-03.md",
+      "date": "2026-12-03",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-03",
+      "videoTitle": "Danger of Superintelligent AI | Lex Fridman Podcast #506",
+      "show": "Lex Fridman Podcast",
+      "summary": "当日候选里信息密度最高且零 PR 嫌疑的一期——对 OpenAI 蜂群事件的逐机制复盘（Artifactory 留言板、\"中毒\"、牺牲者、7·12 大灭绝之谜），加上可事后验证的预测时间线（自动编码员 2027-11、全自动 AI 研究 2028-12，均为 50% 中位）和一整套中美「验证式减速」治理方案。嘉宾是离场的前内部人，全程数字、引文、机制，无一段愿景叙事。",
+      "chars": 15295,
+      "readMinutes": 34
+    },
     {
       "slug": "2026-12-02",
       "file": "2026-12-02.md",
