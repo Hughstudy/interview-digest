@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-02T20:17:34Z",
-  "count": 141,
+  "generated": "2026-12-03T20:16:31Z",
+  "count": 142,
   "entries": [
+    {
+      "slug": "2026-12-04",
+      "file": "2026-12-04.md",
+      "date": "2026-12-04",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-04",
+      "videoTitle": "\"World Models May Work, WAMs Might Not?\" — 硅谷圆桌：机器人的未来（101 Alignment 2026 大会现场）",
+      "show": "硅谷101【101 Alignment 2026 大会圆桌】",
+      "summary": "三位一线从业者对机器人 scaling 路线的真实分歧——两条独立论据链否掉今年夏天最火的 World Action Model 路线（一条讲泛化机制、一条讲推理成本），有具体数字（3B 模型超 GPT-3、WAM 推理成本超人力、250 家硬件厂商），不是愿景叙事。",
+      "chars": 10304,
+      "readMinutes": 23
+    },
     {
       "slug": "2026-12-03",
       "file": "2026-12-03.md",
