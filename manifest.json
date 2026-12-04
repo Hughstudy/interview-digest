@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-03T20:16:31Z",
-  "count": 142,
+  "generated": "2026-12-04T20:19:03Z",
+  "count": 143,
   "entries": [
+    {
+      "slug": "2026-12-05",
+      "file": "2026-12-05.md",
+      "date": "2026-12-05",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-05",
+      "videoTitle": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】",
+      "show": "硅谷101视频播客",
+      "summary": "Jeff Dean的新实验室成立4个月种子轮融12亿美元、AMD以80亿美元收购零收入的World Labs——在同一个新闻周里，一位给Anthropic累计投了超过10亿美元的VC坐下来承认\"这笔账我们谁也算不出来\"，并爆料至少一半的NeoLabs融资用的是分档定价结构。这是理解当前硅谷估值体系最诚实的一份切片。",
+      "chars": 16177,
+      "readMinutes": 36
+    },
     {
       "slug": "2026-12-04",
       "file": "2026-12-04.md",
