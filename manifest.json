@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T20:19:03Z",
-  "count": 143,
+  "generated": "2026-12-05T15:28:11Z",
+  "count": 144,
   "entries": [
     {
       "slug": "2026-12-05",
@@ -13,6 +13,18 @@
       "summary": "Jeff Dean的新实验室成立4个月种子轮融12亿美元、AMD以80亿美元收购零收入的World Labs——在同一个新闻周里，一位给Anthropic累计投了超过10亿美元的VC坐下来承认\"这笔账我们谁也算不出来\"，并爆料至少一半的NeoLabs融资用的是分档定价结构。这是理解当前硅谷估值体系最诚实的一份切片。",
       "chars": 16177,
       "readMinutes": 36
+    },
+    {
+      "slug": "2026-12-05-ai-crypto-zhang-jiaheng",
+      "file": "2026-12-05-ai-crypto-zhang-jiaheng.md",
+      "date": "2026-12-05",
+      "kind": "extra",
+      "title": "硅谷坐标X × 张嘉恒：AI 攻破密码学的技术真相",
+      "videoTitle": "",
+      "show": "",
+      "summary": "主播先问最基础的问题：今天的加密体系到底靠什么。张嘉恒用一条历史线回答——",
+      "chars": 9112,
+      "readMinutes": 20
     },
     {
       "slug": "2026-12-04",
