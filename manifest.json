@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T20:13:35Z",
-  "count": 145,
+  "generated": "2026-12-06T12:12:25Z",
+  "count": 146,
   "entries": [
     {
       "slug": "2026-12-06",
@@ -13,6 +13,18 @@
       "summary": "数据库是被忽视的AI基础设施投资主线——杨传辉把 OLTP/OLAP、湖库一体、Agent 数据需求的技术链条讲得相当透，恰逢 OceanBase 首轮融资收官（40亿+元、投后240亿+元），是理解「数据层重估」的好材料；⚠️ 注意这是融资窗口期的公司访谈，性能类数字多为嘉宾自报。",
       "chars": 9010,
       "readMinutes": 20
+    },
+    {
+      "slug": "2026-12-06-allin-e299-jensen-buffett-encryption",
+      "file": "2026-12-06-allin-e299-jensen-buffett-encryption.md",
+      "date": "2026-12-06",
+      "kind": "extra",
+      "title": "All-In Podcast E299 · Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "videoTitle": "",
+      "show": "",
+      "summary": "巴菲特于 2026-12-01（周二）去世，享年 96。开场就是 Chamath 的冷面悼词——「每个人终有一死，我们都去同一个地方，行为要与此相称」——随后自嘲式接梗：「我开葬礼电话会议，赌到场人数我赢你」。",
+      "chars": 8690,
+      "readMinutes": 19
     },
     {
       "slug": "2026-12-05",
