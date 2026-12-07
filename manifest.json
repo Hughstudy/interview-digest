@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-07T14:36:45Z",
-  "count": 148,
+  "generated": "2026-12-07T20:12:42Z",
+  "count": 149,
   "entries": [
+    {
+      "slug": "2026-12-08",
+      "file": "2026-12-08.md",
+      "date": "2026-12-08",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-08",
+      "videoTitle": "Mr. Amodei, tear down this wall",
+      "show": "Dwarkesh Patel YouTube 频道",
+      "summary": "Dwarkesh 对 Dario Amodei 最新 pacing 文章的逐条回应——不是泛泛评论，而是提出一条具体可立法的修正案（90 天公开部署等待期），用机制和数字拆解「内外模型差距」为何会自然拉大、为何这是对齐、公众觉醒、权力集中的共同命门。",
+      "chars": 8534,
+      "readMinutes": 19
+    },
     {
       "slug": "2026-12-07",
       "file": "2026-12-07.md",
@@ -23,8 +35,8 @@
       "videoTitle": "",
       "show": "",
       "summary": "开场即正题：OpenAI 刚与另外七家公司联署呼吁加速向后量子加密迁移。Sam 的定性很冷静——「我不知道有迫在眉睫的危机，不知道有什么事需要全世界跳窗」(109-117s)，但模型数学能力的提升速度让他判断「撞上当前密码体系的严重缺陷」是趋势而非意外。",
-      "chars": 8238,
-      "readMinutes": 18
+      "chars": 9982,
+      "readMinutes": 22
     },
     {
       "slug": "2026-12-06",
