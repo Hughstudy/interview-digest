@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T20:17:44Z",
-  "count": 147,
+  "generated": "2026-12-07T14:36:45Z",
+  "count": 148,
   "entries": [
     {
       "slug": "2026-12-07",
@@ -13,6 +13,18 @@
       "summary": "一场罕见的\"VC vs 经济学家\"直接对话——不是创始人讲自家故事，而是把创业者每天挂在嘴边的 network effects / moats / flywheels 拆开，逐个对照经济学里真正存在（或不存在）的概念。对判断 AI 公司护城河叙事的成色极有用。",
       "chars": 11388,
       "readMinutes": 25
+    },
+    {
+      "slug": "2026-12-07-sam-altman-singularity-a16z",
+      "file": "2026-12-07-sam-altman-singularity-a16z.md",
+      "date": "2026-12-07",
+      "kind": "extra",
+      "title": "a16z Show × Sam Altman：奇点前夜的刹车与油门",
+      "videoTitle": "",
+      "show": "",
+      "summary": "开场即正题：OpenAI 刚与另外七家公司联署呼吁加速向后量子加密迁移。Sam 的定性很冷静——「我不知道有迫在眉睫的危机，不知道有什么事需要全世界跳窗」(109-117s)，但模型数学能力的提升速度让他判断「撞上当前密码体系的严重缺陷」是趋势而非意外。",
+      "chars": 8238,
+      "readMinutes": 18
     },
     {
       "slug": "2026-12-06",
