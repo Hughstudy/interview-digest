@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-08T03:43:50Z",
-  "count": 149,
+  "generated": "2026-12-08T20:17:27Z",
+  "count": 150,
   "entries": [
+    {
+      "slug": "2026-12-09",
+      "file": "2026-12-09.md",
+      "date": "2026-12-09",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-09",
+      "videoTitle": "LEGO: The Greatest Toy of All Time (Audio)",
+      "show": "Acquired Podcast",
+      "summary": "Acquired 季终压轴——用4小时拆解\"一家卖塑料的公司如何成为全球最受信任品牌\"：模块化系统→零售商网络效应→平台→体验式品牌营销平台的四级跳，外加一次距破产数月的死亡深渊与史上最伟大企业自救，信息密度极高，全程机制与数字驱动。",
+      "chars": 18259,
+      "readMinutes": 41
+    },
     {
       "slug": "2026-12-08",
       "file": "2026-12-08.md",
