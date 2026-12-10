@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-09T20:09:16Z",
-  "count": 151,
+  "generated": "2026-12-10T20:10:09Z",
+  "count": 152,
   "entries": [
+    {
+      "slug": "2026-12-11",
+      "file": "2026-12-11.md",
+      "date": "2026-12-11",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-11",
+      "videoTitle": "\"Taking a Step Back\": How AI is Evolving Taobao Amidst 4,000 Apps and Hundreds of Millions of Lines of Code",
+      "show": "硅谷101",
+      "summary": "本期为淘宝赞助内容，选它是因为当日确无更优替代——但它罕见地把「AI 如何进入一个 23 年历史、4000 个系统的大企业」讲到了机制层：知识建模、仿真环境、可追溯决策点、SRE 分级授权，全是别处听不到的工程细节；成色评估见文末，请自行权衡。",
+      "chars": 10148,
+      "readMinutes": 23
+    },
     {
       "slug": "2026-12-10",
       "file": "2026-12-10.md",
