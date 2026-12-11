@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-10T20:10:09Z",
-  "count": 152,
+  "generated": "2026-12-11T20:11:15Z",
+  "count": 153,
   "entries": [
+    {
+      "slug": "2026-12-12",
+      "file": "2026-12-12.md",
+      "date": "2026-12-12",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-12",
+      "videoTitle": "Bill Gates & Brad Gerstner: Trust, AI, & American Philanthropy - 12/11/26 | Audio Only",
+      "show": "Squawk Pod",
+      "summary": "三大优先频道48-72小时内的新片全部已被推荐过，今天选这期2小时前刚发布的 CNBC 独家：Gates 罕见地把 AI 监管诉求、与马斯克的 USAID 之争、巴菲特身后事一次讲透，数字密度高且主持人有真追问；美中不足是后半段 Gerstner 的 America.gives 是当天早晨的上线宣传，自报数据较多。",
+      "chars": 12846,
+      "readMinutes": 29
+    },
     {
       "slug": "2026-12-11",
       "file": "2026-12-11.md",
