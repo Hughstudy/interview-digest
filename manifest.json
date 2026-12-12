@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-12T02:01:22Z",
-  "count": 154,
+  "generated": "2026-12-12T20:09:12Z",
+  "count": 155,
   "entries": [
+    {
+      "slug": "2026-12-13",
+      "file": "2026-12-13.md",
+      "date": "2026-12-13",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-13",
+      "videoTitle": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "show": "All-In Podcast 第 300 期",
+      "summary": "正撞上 AI 监管摊牌窗口的第 300 期：OpenRouter 份额数据、两部法案原文条款、英伟达当日新证词、软银 CDS 异动，一条「AI 政治经济学」因果链全程有实料——但注意本期是反监管阵营的一面倒论述。",
+      "chars": 12766,
+      "readMinutes": 28
+    },
     {
       "slug": "2026-12-12",
       "file": "2026-12-12.md",
