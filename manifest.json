@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T20:11:15Z",
-  "count": 153,
+  "generated": "2026-12-12T02:01:22Z",
+  "count": 154,
   "entries": [
     {
       "slug": "2026-12-12",
@@ -13,6 +13,18 @@
       "summary": "三大优先频道48-72小时内的新片全部已被推荐过，今天选这期2小时前刚发布的 CNBC 独家：Gates 罕见地把 AI 监管诉求、与马斯克的 USAID 之争、巴菲特身后事一次讲透，数字密度高且主持人有真追问；美中不足是后半段 Gerstner 的 America.gives 是当天早晨的上线宣传，自报数据较多。",
       "chars": 12846,
       "readMinutes": 29
+    },
+    {
+      "slug": "2026-12-12-acquired-tsmc-founder-morris-chang",
+      "file": "2026-12-12-acquired-tsmc-founder-morris-chang.md",
+      "date": "2026-12-12",
+      "kind": "extra",
+      "title": "📹 Acquired 深读 | TSMC 创始人张忠谋（Morris Chang）专访",
+      "videoTitle": "TSMC Founder Morris Chang",
+      "show": "Acquired Podcast",
+      "summary": "飞赴台积电专访创始人张忠谋——官方称这是 17 年来他唯一的英文长访谈，半导体代工商业模式的完整发明史。",
+      "chars": 21004,
+      "readMinutes": 47
     },
     {
       "slug": "2026-12-11",
