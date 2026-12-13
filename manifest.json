@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T20:09:12Z",
-  "count": 155,
+  "generated": "2026-12-13T08:51:09Z",
+  "count": 156,
   "entries": [
     {
       "slug": "2026-12-13",
@@ -13,6 +13,18 @@
       "summary": "正撞上 AI 监管摊牌窗口的第 300 期：OpenRouter 份额数据、两部法案原文条款、英伟达当日新证词、软银 CDS 异动，一条「AI 政治经济学」因果链全程有实料——但注意本期是反监管阵营的一面倒论述。",
       "chars": 12766,
       "readMinutes": 28
+    },
+    {
+      "slug": "2026-12-13-google-bill-jia-ai-infra",
+      "file": "2026-12-13-google-bill-jia-ai-infra.md",
+      "date": "2026-12-13",
+      "kind": "extra",
+      "title": "从算力到规模：AI基础设施的未来 —— 对话 Google 工程副总裁 Bill Jia",
+      "videoTitle": "",
+      "show": "",
+      "summary": "主持人开场直接抛出问题：AI 需求共识已定、基建必须建，那站在基础设施位置上，看到什么好的创业机会？Bill Jia 给出的是一个预告式答案——「如果我在基础设施领域，我一定会投资开发某类 agent：成本效率极高、可扩展性极强」（[17.2-24.3s] \"I would definitely invest in developing certain kinds of agents that are very cost-effic...",
+      "chars": 9486,
+      "readMinutes": 21
     },
     {
       "slug": "2026-12-12",
