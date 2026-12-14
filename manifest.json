@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-13T20:10:37Z",
-  "count": 157,
+  "generated": "2026-12-14T20:11:45Z",
+  "count": 158,
   "entries": [
+    {
+      "slug": "2026-12-15",
+      "file": "2026-12-15.md",
+      "date": "2026-12-15",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-15",
+      "videoTitle": "AI Is Fast to Try and Slow to Adopt. Here's Why.",
+      "show": "a16z Podcast",
+      "summary": "今日重点频道（硅谷101、All-In、Lex、Dwarkesh、bg2）48-72 小时内均无新长片（All-In 最新一集昨天已推），唯一同时满足「新鲜 + 高密度 + 非 PR」的是这期——两位资深分析者围绕 Benedict Evans 年度新 presentation 的批判性对谈，核心问题恰好命中盘前主线：模型在飞速变强，但普通人使用频率极低，而 CapEx 已经越过 hyperscaler 的现金流——这场收入端与支出...",
+      "chars": 12110,
+      "readMinutes": 27
+    },
     {
       "slug": "2026-12-14",
       "file": "2026-12-14.md",
