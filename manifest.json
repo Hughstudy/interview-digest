@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-14T20:11:45Z",
-  "count": 158,
+  "generated": "2026-12-15T20:10:30Z",
+  "count": 159,
   "entries": [
+    {
+      "slug": "2026-12-16",
+      "file": "2026-12-16.md",
+      "date": "2026-12-16",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-16",
+      "videoTitle": "How a Team Inside Goldman Sachs Became the Model for Sixth Street",
+      "show": "The a16z Show",
+      "summary": "罕见的信贷视角拆解 AI 资本开支——$2000 亿芯片滞留仓库、数据中心施工贷\"消化不良\"的完整传导链、为什么中间层信贷不值得碰。硅谷101和 All-In 近一周无新片，这是全网最新的高密度长访谈，而且正好补上你持续追踪的\"AI capex 融资链\"拼图（接 Dylan Patel 算力信用、硅谷101 影子借贷那两期）。",
+      "chars": 10120,
+      "readMinutes": 22
+    },
     {
       "slug": "2026-12-15",
       "file": "2026-12-15.md",
