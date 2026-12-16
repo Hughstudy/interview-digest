@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-15T20:10:30Z",
-  "count": 159,
+  "generated": "2026-12-16T20:09:11Z",
+  "count": 160,
   "entries": [
+    {
+      "slug": "2026-12-17",
+      "file": "2026-12-17.md",
+      "date": "2026-12-17",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-17",
+      "videoTitle": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "show": "The All-In Interview",
+      "summary": "在资本市场重新审视 AI capex 回报、Amazon 自由现金流转负的当口，执掌全球最大云的 CEO 给出从芯片到应用的完整答卷——单季 770 亿美元开支的解剖、Bedrock 引擎 65 天重写、Marketplace 三次失败史都值得细读；但纽约配送法案一段是当着你的面做游说，读时请自带过滤器。",
+      "chars": 11389,
+      "readMinutes": 25
+    },
     {
       "slug": "2026-12-16",
       "file": "2026-12-16.md",
