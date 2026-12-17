@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-16T20:09:11Z",
-  "count": 160,
+  "generated": "2026-12-17T20:11:24Z",
+  "count": 161,
   "entries": [
+    {
+      "slug": "2026-12-18",
+      "file": "2026-12-18.md",
+      "date": "2026-12-18",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-18",
+      "videoTitle": "Nvidia Halves From Record High as Huang Scrutiny Grows",
+      "show": "Bloomberg Tech，Ed Ludlow 主持",
+      "summary": "Nvidia 自历史高点腰斩、$2.9 万亿美元市值蒸发当天的全景复盘——黄仁勋丑闻最新闭门证词、G20 后中美芯片缓和新信号、明日 Lutnick 国会听证前瞻，外加 Palmer Luckey 首次上电视深谈 Erebor 银行的\"金融武器\"机制。当日硅谷101 / All-In / Lex / Dwarkesh / Acquired 均 48-72 小时内无新内容，这是候选池里密度最高的一条。",
+      "chars": 9772,
+      "readMinutes": 22
+    },
     {
       "slug": "2026-12-17",
       "file": "2026-12-17.md",
