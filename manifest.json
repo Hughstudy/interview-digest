@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-17T20:11:24Z",
-  "count": 161,
+  "generated": "2026-12-18T20:06:43Z",
+  "count": 162,
   "entries": [
+    {
+      "slug": "2026-12-19",
+      "file": "2026-12-19.md",
+      "date": "2026-12-19",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-19",
+      "videoTitle": "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026（Selling Chips, Open Models, and Taking on Office: AWS' New AI Business）",
+      "show": "硅谷101",
+      "summary": "在市场正为「AI泡沫破没破」争论的当口，硅谷101用AWS财报里的矛盾数字（营收加速+自由现金流转负）作钩子，把re:Invent上近百项发布串成一条完整的商业逻辑链——算力、模型、Agent、安全四层全讲透了机制和数字，是本月信息密度最高的云厂商深度报道。",
+      "chars": 11777,
+      "readMinutes": 26
+    },
     {
       "slug": "2026-12-18",
       "file": "2026-12-18.md",
