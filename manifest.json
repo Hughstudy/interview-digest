@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-19T02:00:53Z",
-  "count": 163,
+  "generated": "2026-12-19T20:08:37Z",
+  "count": 164,
   "entries": [
+    {
+      "slug": "2026-12-20",
+      "file": "2026-12-20.md",
+      "date": "2026-12-20",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-20",
+      "videoTitle": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will（第301期）",
+      "show": "All-In Podcast",
+      "summary": "硅谷各深度频道近一周都无新片（Dwarkesh/Lex/Acquired/bg2 最新一期均已被覆盖），唯一的新增长内容就是这期19小时前的 All-In：Lutnick 听证会复盘 + Chamath 用 Anthropic 图表把 RSI 讲成估值问题 + 全员拆解巴菲特遗嘱，信息密度和话题相关度都在线。",
+      "chars": 11830,
+      "readMinutes": 26
+    },
     {
       "slug": "2026-12-19",
       "file": "2026-12-19.md",
