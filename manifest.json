@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-20T14:46:08Z",
-  "count": 164,
+  "generated": "2026-12-20T20:16:38Z",
+  "count": 165,
   "entries": [
+    {
+      "slug": "2026-12-21",
+      "file": "2026-12-21.md",
+      "date": "2026-12-21",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-21",
+      "videoTitle": "Blue Owl's CEO on Where the Trillions to Build AI Will Come From",
+      "show": "The a16z Show",
+      "summary": "AI 叙事里最稀缺的\"钱从哪来\"视角——私募信贷操盘手亲述万亿数据中心融资的完整机制（净租赁、辛迪加、保险资金、集中度约束），复盘 SaaSpocalypse 误读，并给出黄仁勋离任后 AI 供应链成本重估的推演。⚠️注意：录制于 11 月中旬（Anthropic 上市前夜），发布于 12 月 19 日，内容时点比标题看起来早一个月；a16z 官方频道出品，PR 成色中等（详见文末评估）。",
+      "chars": 10837,
+      "readMinutes": 24
+    },
     {
       "slug": "2026-12-20",
       "file": "2026-12-20.md",
