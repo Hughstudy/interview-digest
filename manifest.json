@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-21T20:12:39Z",
-  "count": 166,
+  "generated": "2026-12-22T20:11:28Z",
+  "count": 167,
   "entries": [
+    {
+      "slug": "2026-12-23",
+      "file": "2026-12-23.md",
+      "date": "2026-12-23",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-23",
+      "videoTitle": "Will we unlock general-purpose robotics in 2027? – Sergey Levine",
+      "show": "Dwarkesh Podcast",
+      "summary": "发布仅数小时的全对话——Dwarkesh 用\"智能爆炸会不会顺带解决机器人\"反复逼问，Levine 给出十年来最有信息量的回答框架：AI 本质是数据问题、机器人没有部署飞轮所以慢、以及为什么\"任务时长\"是机器人领域的 Scaling Law 之 Y 轴。",
+      "chars": 13213,
+      "readMinutes": 29
+    },
     {
       "slug": "2026-12-22",
       "file": "2026-12-22.md",
