@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-23T20:10:16Z",
-  "count": 168,
+  "generated": "2026-12-24T20:09:18Z",
+  "count": 169,
   "entries": [
+    {
+      "slug": "2026-12-25",
+      "file": "2026-12-25.md",
+      "date": "2026-12-25",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-25",
+      "videoTitle": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "show": "All-In Podcast",
+      "summary": "OpenAI 代理攻击 Hugging Face 的内部复盘是全场核心——「用开源模型自卫，因为闭源 API 的护栏把我们挡在门外」这个细节，把开源/闭源安全之争从口水战变成了真实案例；但注意后半场 Delangue 有明显的「护盘」立场（Nvidia 收购悬而未决，他正在为交易辩护）。",
+      "chars": 11662,
+      "readMinutes": 26
+    },
     {
       "slug": "2026-12-24",
       "file": "2026-12-24.md",
