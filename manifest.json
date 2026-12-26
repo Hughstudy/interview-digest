@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-26T03:45:13Z",
-  "count": 171,
+  "generated": "2026-12-26T20:09:27Z",
+  "count": 172,
   "entries": [
+    {
+      "slug": "2026-12-27",
+      "file": "2026-12-27.md",
+      "date": "2026-12-27",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-27",
+      "videoTitle": "Visiting a US Data Center: What Are Protesters Really Opposing? 【101 Explain】（实探美国数据中心：抗议者到底在反对什么？）",
+      "show": "硅谷101",
+      "summary": "独立媒体实地走了三个真实样本点（居民区旁未投运项目、公投禁掉的加州项目、已投运的 Stargate Abilene），把\"AI 基建的民意账单\"从抽象的 NIMBY 标签拆成了噪音/水/房租/通勤/工会就业五条具体利益线——正好接上你之前关注的「数据中心影子借贷」「政治博弈」主线，这是投资叙事之外最缺的第三视角：住在墙对面的人。",
+      "chars": 10284,
+      "readMinutes": 23
+    },
     {
       "slug": "2026-12-26",
       "file": "2026-12-26.md",
