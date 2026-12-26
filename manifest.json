@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-26T02:01:00Z",
-  "count": 170,
+  "generated": "2026-12-26T03:45:13Z",
+  "count": 171,
   "entries": [
+    {
+      "slug": "2026-12-26",
+      "file": "2026-12-26.md",
+      "date": "2026-12-26",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-26",
+      "videoTitle": "Gemini's Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+      "show": "The a16z Show",
+      "summary": "48–72小时窗口内唯一符合密度门槛的深度访谈（硅谷101/All-In/Lex/Dwarkesh 均无新内容，最新几条已推荐过）——两位 Gemini 核心负责人少见地直谈\"快发快修\"节奏、写作质量为何回不来、agent 的主动性与信任问题，含金量高于常规 a16z 访谈；注意这是 a16z Show，整体基调偏向合作叙事，批评性追问有限。",
+      "chars": 10770,
+      "readMinutes": 24
+    },
     {
       "slug": "2026-12-26-acquired-nvidia-the-machine-learning-company-2006-2022",
       "file": "2026-12-26-acquired-nvidia-the-machine-learning-company-2006-2022.md",
