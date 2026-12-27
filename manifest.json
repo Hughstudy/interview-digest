@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-26T20:09:27Z",
-  "count": 172,
+  "generated": "2026-12-27T20:08:38Z",
+  "count": 173,
   "entries": [
+    {
+      "slug": "2026-12-28",
+      "file": "2026-12-28.md",
+      "date": "2026-12-28",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-28",
+      "videoTitle": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "show": "Yannic Kilcher 频道论文精读系列",
+      "summary": "优先频道（硅谷101/All-In/Dwarkesh/Lex/Acquired/BG2）过去 72 小时均无新长视频，按「宁缺毋滥」规则选了 4 天前发布的这篇论文精读——单嘉宾无 PR 问题，信息密度极高：讲透了「长上下文 + 稀疏注意力」这个直接影响所有 LLM 长文本推理成本与质量的机制性问题，且推理链条完整可复述。",
+      "chars": 8108,
+      "readMinutes": 18
+    },
     {
       "slug": "2026-12-27",
       "file": "2026-12-27.md",
