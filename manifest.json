@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-27T20:08:38Z",
-  "count": 173,
+  "generated": "2026-12-28T20:10:53Z",
+  "count": 174,
   "entries": [
+    {
+      "slug": "2026-12-29",
+      "file": "2026-12-29.md",
+      "date": "2026-12-29",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-29",
+      "videoTitle": "Why AI Labs Could Become Drug Companies",
+      "show": "a16z 播客",
+      "summary": "当日各重点频道 48-72 小时内无新增长视频（硅谷101/All-In/Lex/Dwarkesh/Acquired 最新一期全部已推荐过），在存量候选中选了这个信息密度最高的：它不讲\"AI 能不能预测蛋白质折叠\"，而讲一个被忽视的命题——科学能力=模仿科学家本人的决策过程，并把制药全流程拆成可建模的长序列决策，给出了 LifeSciBench、\"零人生物科技\"等具体机制。注意：a16z 频道+创始人嘉宾，有 PR 嫌疑，但内容技术...",
+      "chars": 9235,
+      "readMinutes": 21
+    },
     {
       "slug": "2026-12-28",
       "file": "2026-12-28.md",
