@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-28T20:10:53Z",
-  "count": 174,
+  "generated": "2026-12-29T20:11:11Z",
+  "count": 175,
   "entries": [
+    {
+      "slug": "2026-12-30",
+      "file": "2026-12-30.md",
+      "date": "2026-12-30",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-30",
+      "videoTitle": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts（Bloomberg Tech 年末收官整集）",
+      "show": "Bloomberg Technology",
+      "summary": "Bloomberg 独家首曝 Nvidia「海外卖算力收入分成」新模式的运作细节（每小时 GPU 租金前 5 美元归云商、超出部分分成），叠加 Lutnick 听证会复盘与 Synopsys CEO 专访——当日候选中（HF CEO / Sergey Levine / Lex #507 等已全部推荐过）这是信息密度最高且 CLEAN 的一期，适合当作 AI 基建叙事的「年终状态快照」看。",
+      "chars": 9544,
+      "readMinutes": 21
+    },
     {
       "slug": "2026-12-29",
       "file": "2026-12-29.md",
