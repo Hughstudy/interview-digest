@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-29T20:11:11Z",
-  "count": 175,
+  "generated": "2026-12-30T20:11:41Z",
+  "count": 176,
   "entries": [
+    {
+      "slug": "2026-12-31",
+      "file": "2026-12-31.md",
+      "date": "2026-12-31",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2026-12-31",
+      "videoTitle": "What a Former Roblox CPO and YouTube VP Sees Coming in AI",
+      "show": "a16z Podcast",
+      "summary": "过去 72 小时各重点频道都没有新的高质量长访谈（硅谷101最新一期已是9天前、All-In 6天前、Lex 9天前且全部已推荐过），今天从 5-13 天窗口里选了这期：价值不在 AI 预测，而在一个管过四类平台（主机、社交游戏、语音助理、UGC 平台）的老产品人做的系统性复盘——尤其是 Google Assistant 为什么输给 ChatGPT 的三步归因，和 YouTube 推荐系统搬到 Roblox 为什么会失效的对比。发布...",
+      "chars": 11112,
+      "readMinutes": 25
+    },
     {
       "slug": "2026-12-30",
       "file": "2026-12-30.md",
