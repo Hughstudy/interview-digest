@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-31T07:03:37Z",
-  "count": 177,
+  "generated": "2026-12-31T20:11:16Z",
+  "count": 178,
   "entries": [
+    {
+      "slug": "2027-01-01",
+      "file": "2027-01-01.md",
+      "date": "2027-01-01",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2027-01-01",
+      "videoTitle": "All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba",
+      "show": "All-In Podcast",
+      "summary": "年度 Bestie Awards 看似娱乐，但这期实际是一份高密度的「2026 全年盘点」：空袭古巴事实卡、Micron 财报数字、科学论文造假风暴、Anthropic agent swarm 失控事件，干货占比远超以往奖项集；同时要坦白说明——这是本期节目自嘲的「最低准备度」节目，部分奖项（meme、媒体推荐）纯属娱乐，纯新闻密度不如往期常规集，但 48h 内全频道确实只有它是新发布的深度长内容。",
+      "chars": 14895,
+      "readMinutes": 33
+    },
     {
       "slug": "2026-12-31",
       "file": "2026-12-31.md",
