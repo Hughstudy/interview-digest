@@ -1,7 +1,19 @@
 {
-  "generated": "2026-12-31T20:11:16Z",
-  "count": 178,
+  "generated": "2027-01-01T20:08:22Z",
+  "count": 179,
   "entries": [
+    {
+      "slug": "2027-01-02",
+      "file": "2027-01-02.md",
+      "date": "2027-01-02",
+      "kind": "daily",
+      "title": "📹 每日长访谈深度总结 | 2027-01-02",
+      "videoTitle": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "show": "Lex Fridman Podcast",
+      "summary": "Anthropic/OpenAI 12月声明\"发现互联网底层密码学弱点\"之后，请到密码学领域最有公信力的老兵来给全局判个分——他的核心结论是\"短期悲观、长期乐观\"，且给出了大量可自行验证的观测指标。",
+      "chars": 15401,
+      "readMinutes": 34
+    },
     {
       "slug": "2027-01-01",
       "file": "2027-01-01.md",
