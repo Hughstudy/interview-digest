@@ -459,6 +459,12 @@ async function initReader(updateScroll) {
 
   if (!slug || /[\\/]|\.\./.test(slug)) return showState("Not found", "缺少或无效的文件参数。");
 
+  // Track user interaction from the very start (before the async manifest/md fetch) so a
+  // slow-network reader who scrolls during loading is never overridden by a later restore.
+  let userTouched = false;
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach((evt) =>
+    addEventListener(evt, () => { userTouched = true; }, { once: true, passive: true }));
+
   const [entries, md] = await Promise.all([
     loadManifest(),
     fetch(`${CONFIG.contentDir}${encodeURIComponent(slug)}.md`, { cache: "no-cache" })
@@ -487,6 +493,89 @@ async function initReader(updateScroll) {
   body.innerHTML = DOMPurify.sanitize(marked.parse(src));
   enhanceProse(body);
   const toc = buildToc(body);
+
+  // Remember reading position (section id + intra-section ratio), restore on revisit.
+  // Survives browser restart via localStorage; keyed per slug; no restore when a #hash is present.
+  const posKey = `readpos:${slug}`;
+  const sections = toc.filter((t) => t.level === 2).map((t) => t.el);
+  // Layout position (offsetTop chain), NOT getBoundingClientRect — the reveal() intro
+  // applies a translateY to h2s, which would leak into rect-based measurements.
+  const sectionTop = (el) => {
+    let y = 0;
+    for (let n = el; n; n = n.offsetParent) y += n.offsetTop;
+    return y;
+  };
+  const sectionSpan = (i) => {
+    const top = sectionTop(sections[i]);
+    const end = i + 1 < sections.length ? sectionTop(sections[i + 1]) : document.documentElement.scrollHeight;
+    return { top, end };
+  };
+  let saveTimer = 0, lastSave = 0;
+  // allowClear: scrolling back near the top means "restarting" — clear the bookmark.
+  // pagehide keeps it (closing the page at the top must not wipe a deep bookmark).
+  const savePos = (allowClear = false) => {
+    if (!sections.length) return;
+    if (scrollY < 240) {
+      if (allowClear) try { localStorage.removeItem(posKey); } catch (e) {}
+      return;
+    }
+    let i = sections.length - 1;
+    while (i > 0 && sectionTop(sections[i]) > scrollY) i--;
+    const { top, end } = sectionSpan(i);
+    const ratio = end > top ? Math.min(1, Math.max(0, (scrollY - top) / (end - top))) : 0;
+    lastSave = Date.now();
+    try { localStorage.setItem(posKey, JSON.stringify({ id: sections[i].id, ratio })); } catch (e) {}
+  };
+  // Trailing debounce (800ms after scroll stops) + 3s max-wait during long scrolls,
+  // so progress is never lost mid-read; pagehide covers "left within 800ms".
+  // NOTE: no location.hash guard here — a TOC click leaves a hash in the URL (history.
+  // replaceState), and blocking saves on it would freeze the bookmark forever after.
+  const scheduleSave = () => {
+    // Reaching the top region means "restarting" — clear immediately, no debounce.
+    // (Waiting 800ms here would let a fast page-close resurrect the old deep bookmark.)
+    if (scrollY < 240) {
+      clearTimeout(saveTimer);
+      savePos(true);
+      return;
+    }
+    clearTimeout(saveTimer);
+    if (Date.now() - lastSave > 3000) savePos(true);
+    saveTimer = setTimeout(() => savePos(true), 800);
+  };
+  addEventListener("scroll", scheduleSave, { passive: true });
+  addEventListener("pagehide", () => savePos(false));
+
+  if (!location.hash) {
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem(posKey) || "null"); } catch (e) {}
+    const el = saved && saved.id && document.getElementById(saved.id);
+    if (el && Number.isFinite(saved.ratio)) {
+      const ratio = Math.min(1, Math.max(0, saved.ratio));
+      let landed = -1; // where the browser actually landed after the last jump
+      const jump = () => {
+        if (userTouched || location.hash) return;
+        const i = sections.indexOf(el);
+        if (i < 0) return;
+        const { top, end } = sectionSpan(i);
+        const y = top + ratio * (end - top);
+        if (window.lenis) window.lenis.scrollTo(y, { immediate: true });
+        else window.scrollTo(0, y);
+        landed = scrollY;
+      };
+      // Wait for the reader render pipeline (emit("read") -> ScrollTrigger.refresh) and fonts
+      // to finish first — an earlier jump gets clobbered by the refresh.
+      (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(() => {
+        jump();
+        // Re-clamp after the pipeline settles — only if the user hasn't scrolled since and the
+        // position wasn't clobbered. Baseline = actual landing spot, so a clamped first jump
+        // or a successful 500ms re-clamp still allows the 2000ms check. (Best effort: no
+        // explicit "refresh done" signal exists from motion.js.)
+        [500, 2000].forEach((ms) => setTimeout(() => {
+          if (landed >= 0 && Math.abs(scrollY - landed) <= 2) jump();
+        }, ms));
+      }, 300));
+    }
+  }
 
   // Header
   const p = entry.date ? dateParts(entry.date) : null;
