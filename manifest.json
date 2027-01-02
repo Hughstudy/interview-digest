@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T20:08:22Z",
-  "count": 179,
+  "generated": "2027-01-02T02:00:30Z",
+  "count": 180,
   "entries": [
     {
       "slug": "2027-01-02",
@@ -13,6 +13,18 @@
       "summary": "Anthropic/OpenAI 12月声明\"发现互联网底层密码学弱点\"之后，请到密码学领域最有公信力的老兵来给全局判个分——他的核心结论是\"短期悲观、长期乐观\"，且给出了大量可自行验证的观测指标。",
       "chars": 15401,
       "readMinutes": 34
+    },
+    {
+      "slug": "2027-01-02-acquired-nvidia-the-dawn-of-the-ai-era",
+      "file": "2027-01-02-acquired-nvidia-the-dawn-of-the-ai-era.md",
+      "date": "2027-01-02",
+      "kind": "extra",
+      "title": "📹 Acquired 深读 | Nvidia Part III: The Dawn of the AI Era (2022-2023)",
+      "videoTitle": "Nvidia Part III: The Dawn of the AI Era",
+      "show": "Acquired Podcast",
+      "summary": "AI 时代黎明：第八大市值公司是怎么炼成的。",
+      "chars": 26705,
+      "readMinutes": 59
     },
     {
       "slug": "2027-01-01",
